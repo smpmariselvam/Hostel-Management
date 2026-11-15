@@ -1,0 +1,16 @@
+{
+  "name": "hostel-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hostel Management System — local file database (no MongoDB)",
+  "scripts": {
+    "setup:env": "node scripts/setup-env.js",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run setup:env && npm run seed --prefix backend",
+    "dev:backend": "npm run start --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start": "node scripts/run-local.js",
+    "dev": "node scripts/run-local.js",
+    "build": "npm run build --prefix frontend"
+  }
+}
